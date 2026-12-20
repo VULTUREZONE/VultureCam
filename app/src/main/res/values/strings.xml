@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">VultureCam</string>
+    <string name="mode_photo">PHOTO</string>
+    <string name="mode_video">VIDEO</string>
+    <string name="mode_vlog">VLOG</string>
+    <string name="permission_needed">Camera और Microphone permission दें ताकि फ़ोटो और वीडियो रिकॉर्ड हो सकें।</string>
+    <string name="grant_permission">Allow Permission</string>
+    <string name="settings_title">Camera Settings</string>
+</resources>

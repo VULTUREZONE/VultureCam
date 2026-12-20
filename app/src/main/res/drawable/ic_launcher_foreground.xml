@@ -1,0 +1,28 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Crisp outer camera ring -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#F5FFFFFF"
+        android:strokeWidth="3.2"
+        android:pathData="M54,30A24,24 0,1 1,53.99 30z" />
+    <!-- Subtle dark glass lens body -->
+    <path
+        android:fillColor="#162133"
+        android:pathData="M54,39A15,15 0,1 1,53.99 39z" />
+    <!-- Clean center pupil -->
+    <path
+        android:fillColor="#05070A"
+        android:pathData="M54,46A8,8 0,1 1,53.99 46z" />
+    <!-- Single crisp highlight glint -->
+    <path
+        android:fillColor="#D9FFFFFF"
+        android:pathData="M49.5,45A2.3,2.3 0,1 1,49.49 45z" />
+    <!-- Minimal pro gold indicator dot -->
+    <path
+        android:fillColor="#FFFFD60A"
+        android:pathData="M71.5,36.5A2.3,2.3 0,1 1,71.49 36.5z" />
+</vector>

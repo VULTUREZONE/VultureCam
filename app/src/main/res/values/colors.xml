@@ -1,0 +1,11 @@
+<resources>
+    <color name="bg_black">#000000</color>
+    <color name="surface_dark">#161618</color>
+    <color name="pill_bg">#661C1C1E</color>
+    <color name="pill_active">#FFFFFFFF</color>
+    <color name="accent_gold">#FFFFD60A</color>
+    <color name="record_red">#FFFF3B30</color>
+    <color name="text_primary">#FFFFFFFF</color>
+    <color name="text_secondary">#B3FFFFFF</color>
+    <color name="grid_line">#55FFFFFF</color>
+</resources>
